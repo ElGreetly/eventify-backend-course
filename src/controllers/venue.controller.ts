@@ -1,6 +1,6 @@
 import type { RequestHandler } from "express";
-import type { CreateVenueInput, UpdateVenueInput, VenueQueryInput } from "../schemas/venue.schema.js";
-import type { VenueService } from "../services/venue.service.js";
+import type { CreateVenueInput, UpdateVenueInput, VenueQueryInput } from "../schemas/venue.schema.ts";
+import type { VenueService } from "../services/venue.service.ts";
 
 type VenueIdParams = { id: string };
 

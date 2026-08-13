@@ -1,8 +1,8 @@
 import http from "node:http";
 import fs from "node:fs/promises";
 import path from "node:path";
-import type { Event } from "./domain.js";
-import { findById } from "./domain.js";
+import type { Event } from "./domain.ts";
+import { findById } from "./domain.ts";
 
 const PORT = process.env.PORT || 3000;
 const DATA_PATH = path.resolve("data/events.json");

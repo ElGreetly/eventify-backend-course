@@ -1,6 +1,6 @@
 import express from "express";
-import venueRouter from "./routes/venue.router.js";
-import { errorHandler } from "./middleware/error-handler.js";
+import venueRouter from "./routes/venue.router.ts";
+import { errorHandler } from "./middleware/error-handler.ts";
 
 const app = express();
 

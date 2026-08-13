@@ -1,5 +1,5 @@
-import { Request, Response, NextFunction } from "express";
-import { HttpError } from "../errors/http-error.js";
+import type { NextFunction, Request, Response } from "express";
+import { HttpError } from "../errors/http-error.ts";
 
 export const errorHandler = (
   err: Error,

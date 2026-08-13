@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
-import type { CreateVenueInput, UpdateVenueInput, VenueQueryInput } from "../schemas/venue.schema.js";
-import { HttpError } from "../errors/http-error.js";
+import type { CreateVenueInput, UpdateVenueInput, VenueQueryInput } from "../schemas/venue.schema.ts";
+import { HttpError } from "../errors/http-error.ts";
 
 export interface Venue {
   id: string;

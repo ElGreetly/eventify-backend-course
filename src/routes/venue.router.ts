@@ -1,8 +1,8 @@
 import { Router } from "express";
-import { VenueService } from "../services/venue.service.js";
-import { VenueController } from "../controllers/venue.controller.js";
-import { validate, validateQuery } from "../middleware/validate.js";
-import { createVenueSchema, updateVenueSchema, venueQuerySchema } from "../schemas/venue.schema.js";
+import { VenueService } from "../services/venue.service.ts";
+import { VenueController } from "../controllers/venue.controller.ts";
+import { validate, validateQuery } from "../middleware/validate.ts";
+import { createVenueSchema, updateVenueSchema, venueQuerySchema } from "../schemas/venue.schema.ts";
 
 const router = Router();
 const service = new VenueService();

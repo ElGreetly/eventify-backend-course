@@ -1,7 +1,7 @@
 import type { NextFunction, Request, RequestHandler, Response } from "express";
 import type { ParamsDictionary } from "express-serve-static-core";
 import type { z } from "zod";
-import { HttpError } from "../errors/http-error.js";
+import { HttpError } from "../errors/http-error.ts";
 
 const formatIssues = (issues: z.ZodIssue[]): string =>
   issues.map((issue) => `${issue.path.join(".")}: ${issue.message}`).join("; ");

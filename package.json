@@ -11,7 +11,7 @@
     "dev": "node --watch --env-file=.env src/server.ts",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
-    "test": "echo \"No tests yet - Vitest arrives in Session 6\" && exit 0"
+    "test": "node --test tests/api.test.ts"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
